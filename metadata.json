@@ -1,0 +1,6 @@
+{
+  "name": "Lịch Việt - Lịch Vạn Niên",
+  "description": "Ứng dụng Lịch Việt - Lịch Vạn Niên tích hợp Âm lịch chi tiết, Can Chi, Giờ Hoàng Đạo, Thời tiết trực tuyến, Nhắc nhở ngày Rằm - Mùng Một và Widget màn hình chính.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

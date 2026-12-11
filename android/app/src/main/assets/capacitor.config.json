@@ -1,0 +1,12 @@
+{
+	"appId": "vn.lichviet.vannien",
+	"appName": "Lịch Việt",
+	"webDir": "dist",
+	"android": {
+		"allowMixedContent": false,
+		"backgroundColor": "#F9F9F7"
+	},
+	"server": {
+		"androidScheme": "https"
+	}
+}

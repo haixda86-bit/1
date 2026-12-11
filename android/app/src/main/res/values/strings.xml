@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Lịch Việt</string>
+    <string name="title_activity_main">Lịch Việt</string>
+    <string name="package_name">vn.lichviet.vannien</string>
+    <string name="custom_url_scheme">vn.lichviet.vannien</string>
+    <string name="widget_small_desc">Lịch Việt 2×2 · Âm lịch &amp; Rằm Mùng Một</string>
+    <string name="widget_wide_desc">Lịch Việt 4×2 · Âm lịch, Giờ tốt &amp; Thời tiết</string>
+</resources>

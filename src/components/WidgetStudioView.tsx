@@ -326,7 +326,7 @@ export const WidgetStudioView: React.FC<WidgetStudioViewProps> = ({
             <p>
               {isIOS
                 ? '• iPhone/iPad: Nhấn Chia sẻ trong Safari → Thêm vào MH chính. Nhấn giữ biểu tượng để mở nhanh Hôm nay, Rằm & Mùng 1 hoặc Widget.'
-                : '• Android / Desktop: Cài ứng dụng PWA để có lối tắt nhanh ngoài màn hình chính, hoặc dùng ảnh Widget PNG với tiện ích Ảnh hệ thống.'}
+                : '• Android APK gốc: Dự án đã đóng gói sẵn thư mục android/ với 2 Widget gốc (2×2 & 4×2) và báo thức Rằm/Mùng Một. Mở bằng Android Studio (Build APK) hoặc chạy GitHub Actions để xuất file .apk cài lên máy.'}
             </p>
           </div>
         </section>
